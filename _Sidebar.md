@@ -10,4 +10,7 @@ Getting started
 
 Developer guide
 
-1. [Adding new submodules](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-submodules)
+1. Downloading the code
+2. Compiling the code
+3. [Updating existing submodule state]https://github.com/AquaticEcoDynamics/glm-aed/wiki/Updating-existing-submodules)
+4. [Adding new submodules](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-submodules)
