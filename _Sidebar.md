@@ -5,9 +5,10 @@ Background
 Getting started
 
 1. [Downloading](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Downloading-the-model)
-2. Running example cases
-3. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
-4. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
+2. Running the model
+3. Running example cases
+4. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
+5. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
 
 Developer guide
 
