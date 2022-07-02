@@ -1,5 +1,5 @@
 
 
 
-<img width="963" alt="run_glm" src="https://user-images.githubusercontent.com/7668749/177001536-9155bcf7-1b7c-43ac-8002-43700f2cdd7d.png">
+<img width="600" alt="run_glm" src="https://user-images.githubusercontent.com/7668749/177001536-9155bcf7-1b7c-43ac-8002-43700f2cdd7d.png">
 
