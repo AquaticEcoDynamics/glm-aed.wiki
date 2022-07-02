@@ -1,0 +1,12 @@
+
+As of GLM-AED v3.3, release of the latest stable and development model executable software (*binaries*) is via this repository. 
+
+For users who only need access to a model executable, the executable for your chosen platform can be downloaded without getting the full repository. Simply i) navigate to the binaries folder and goto the relevant OS subdirectory, ii) click on the relevant file (e.g., `glm_3.3.0.zip`) and iii) click the "*download*" button on the right.
+
+Older versions of the GLM-AED package can be accessed [here](https://aquatic.science.uwa.edu.au/research/models/GLM/Download/downloader.php?bin&version=3.1)
+
+Once downloaded, place the model in a working directory.
+
+On Linux, install the .deb package.
+
+On Mac, ...
