@@ -9,15 +9,16 @@ Getting started
 3. glm.nml configuration file
 4. Running example cases
 5. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
-   - output**.nc**
-   - lake**.csv**
-   - depth_specific**.csv**
-   - outlet**.csv**
+   - output **.nc**
+   - lake **.csv**
+   - depth_specific **.csv**
+   - outlet **.csv**
 
 Advanced use
 
 1. Using GLM in R
 2. Restarting a simulation
+3. Customising the WQ setup
 3. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
 
 Developer guide
