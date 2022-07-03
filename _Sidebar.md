@@ -6,7 +6,7 @@ Getting started
 
 1. [Downloading](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Downloading-the-model)
 2. [Running the model](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Running-the-model)
-3. `glm.nml` configuration file
+3. [`glm.nml` configuration file](https://github.com/AquaticEcoDynamics/glm-aed/wiki/The-GLM-configuration-file)
 4. Running example cases
 5. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
    - output **.nc**
@@ -17,9 +17,10 @@ Getting started
 Advanced use
 
 1. Using GLM in R
-2. Restarting a simulation
-3. Customising the WQ setup
-3. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
+2. Command line options
+3. Restarting a simulation
+4. Customising the WQ setup
+5. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
 
 Developer guide
 
