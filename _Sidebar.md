@@ -6,7 +6,7 @@ Getting started
 
 1. [Downloading](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Downloading-the-model)
 2. [Running the model](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Running-the-model)
-3. `**glm.nml**` configuration file
+3. `glm.nml` configuration file
 4. Running example cases
 5. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
    - output **.nc**
