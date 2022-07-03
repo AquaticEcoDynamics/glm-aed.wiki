@@ -1,0 +1,1 @@
+A GLM model simulation is controlled through the main configuration file : `glm.nml`. 
