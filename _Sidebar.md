@@ -9,7 +9,11 @@ Getting started
 3. glm.nml configuration file
 3. Running example cases
 4. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
-5. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
+
+Advanced use
+
+1. Using GLM in R
+2. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
 
 Developer guide
 
@@ -17,3 +21,4 @@ Developer guide
 2. Compiling the code
 3. [Updating existing submodule state](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Updating-existing-submodules)
 4. [Adding new submodules](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-submodules)
+5. Using GLM as a linked library
