@@ -17,7 +17,7 @@ Getting started
 Advanced use
 
 1. Using GLM in R
-2. Command line options
+2. [Command line options](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Command-Line-Options)
 3. Restarting a simulation
 4. Customising the WQ setup
 5. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
