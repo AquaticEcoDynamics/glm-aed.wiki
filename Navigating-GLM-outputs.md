@@ -28,6 +28,170 @@ MATLAB: Create high-quality model outputs using the GLMm scripts
 
 <br>
 
+### output .nc
+<TABLE>
+<TR><TD COLSPAN=3>
+**************************************************************************<BR>
+* global attributes                                                      *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME          </TH><TH> VALUE      </TH></TR>
+<TR><TD> att   </TD><TD> "Title"       </TD><TD> title      </TD></TR>
+<TR><TD> att   </TD><TD> "history"     </TD><TD> history    </TD></TR>
+<TR><TD> att   </TD><TD> "Conventions" </TD><TD> "COARDS"   </TD></TR>
+<TR><TD> att   </TD><TD> "start_time"  </TD><TD> start_time </TD></TR>
+</TABLE>
+
+<TABLE>
+<TR><TD COLSPAN=3>
+**************************************************************************<BR>
+* dimensions                                                             *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME      </TH><TH> VALUE        </TH></TR>
+<TR><TD> dim   </TD><TD> "lon"     </TD><TD> 1            </TD></TR>
+<TR><TD> dim   </TD><TD> "lat"     </TD><TD> 1            </TD></TR>
+<TR><TD>       </TD></TR>
+<TR><TD> dim   </TD><TD> "z"       </TD><TD> nlev         </TD></TR>
+<TR><TD> dim   </TD><TD> "restart" </TD><TD> 17           </TD></TR>
+<TR><TD> dim   </TD><TD> "nzones"  </TD><TD> n_zones+1    </TD></TR>
+<TR><TD> dim   </TD><TD> "time"    </TD><TD> NC_UNLIMITED </TD></TR>
+</TABLE>
+
+<TABLE>
+<TR><TD COLSPAN=4>
+**************************************************************************<BR>
+* coordinates                                                            *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME  </TH><TH> UNITS           </TH><TH> DESCRIPTION </TH></TR>
+<TR><TD> var   </TD><TD> "lon" </TD><TD> "degrees_east"  </TD><TD> Position of the lake </TD></TR>
+<TR><TD> var   </TD><TD> "lat" </TD><TD> "degrees_north" </TD><TD> Position of the lake </TD></TR>
+</TABLE>
+
+<TABLE>
+<TR><TD COLSPAN=4>
+**************************************************************************<BR>
+* restart variables                                                      *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME                </TH><TH> UNITS     </TH><TH> DESCRIPTION </TH></TR>
+<TR><TD> var   </TD><TD> "restart_variables" </TD><TD> "various" </TD><TD>
+    "dep_mx,prev_thick,g_prime_two_layer, energy_avail_max,mass_epi,old_slope,time_end_shear,time_start_shear,
+time_count_end,time_count_sim,half_seiche_period,thermocline_height, f0, fsum,u_f,u0,u_avg"
+</TD></TR>
+</TABLE>
+
+<TABLE>
+<TR><TD COLSPAN=4>
+**************************************************************************<BR>
+* 0D variables          #  t                                             *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME                  </TH><TH> UNITS     </TH><TH> DESCRIPTION          </TH></TR>
+<TR><TD> var   </TD><TD> "NS"                  </TD><TD> "none"    </TD><TD> "Number of Layers"   </TD></TR>
+<TR><TD> var   </TD><TD> "time"                </TD><TD> time_str  </TD><TD>                      </TD></TR>
+<TR><TD> var   </TD><TD> "blue_ice_thickness"  </TD><TD> "meters"  </TD><TD> "Height of Ice"      </TD></TR>
+<TR><TD> var   </TD><TD> "snow_thickness"      </TD><TD> "meters"  </TD><TD> "Height of Snow"     </TD></TR>
+<TR><TD> var   </TD><TD> "white_ice_thickness" </TD><TD> "meters"  </TD><TD> "Height of WhiteIce" </TD></TR>
+<TR><TD> var   </TD><TD> "surface_layer"       </TD><TD> "none"    </TD><TD> "Number of Layers"   </TD></TR>
+<TR><TD> var   </TD><TD> "avg_surf_temp"       </TD><TD> "celsius" </TD><TD> "Running average surface temperature" </TD></TR>
+</TABLE>
+
+<TABLE>
+<TR><TD COLSPAN=4>
+**************************************************************************<BR>
+* 2D variables          #  x,y,t                                         *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME             </TH><TH> UNITS    </TH><TH> DESCRIPTION     </TH></TR>
+<TR><TD> var   </TD><TD> "precipitation"  </TD><TD> "m/s"    </TD><TD> "precipitation" </TD></TR>
+<TR><TD> var   </TD><TD> "evap_mass_flux" </TD><TD> "m/s"    </TD><TD> "evaporation"   </TD></TR>
+<TR><TD> var   </TD><TD> "solar"          </TD><TD> "10E-6m" </TD><TD> "Shortwave"     </TD></TR>
+<TR><TD> var   </TD><TD> "wind"           </TD><TD> "m/s"    </TD><TD> "wind"          </TD></TR>
+<TR><TD> var   </TD><TD> "lake_volume"    </TD><TD> "m3"     </TD><TD> "lake volume"   </TD></TR>
+</TABLE>
+
+<TABLE>
+<TR><TD COLSPAN=4>
+**************************************************************************<BR>
+* 3D variables          #  x,y,z,t                                       *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME    </TH><TH> UNITS     </TH><TH> DESCRIPTION        </TH></TR>
+<TR><TD> var   </TD><TD> "z"     </TD><TD> "meters"  </TD><TD> "layer heights"    </TD></TR>
+<TR><TD> var   </TD><TD> "H"     </TD><TD> "meters"  </TD><TD> "layer heights"    </TD></TR>
+<TR><TD> var   </TD><TD> "V"     </TD><TD> "m3"      </TD><TD> "layer volume"     </TD></TR>
+<TR><TD> var   </TD><TD> "salt"  </TD><TD> "g/kg"    </TD><TD> "salinity"         </TD></TR>
+<TR><TD> var   </TD><TD> "temp"  </TD><TD> "celsius" </TD><TD> "temperature"      </TD></TR>
+<TR><TD> </TD></TR>
+<TR><TD> var   </TD><TD> "dens"  </TD><TD> "unknown" </TD><TD> "density"          </TD></TR>
+<TR><TD> var   </TD><TD> "radn"  </TD><TD> "unknown" </TD><TD> "solar radiation"  </TD></TR>
+<TR><TD> var   </TD><TD> "extc"  </TD><TD> "unknown" </TD><TD> "extc_coef"        </TD></TR>
+<TR><TD> </TD></TR>
+<TR><TD> var   </TD><TD> "umean" </TD><TD> "m/s"     </TD><TD> "mean velocity"    </TD></TR>
+<TR><TD> var   </TD><TD> "uorb"  </TD><TD> "m/s"     </TD><TD> "orbital velocity" </TD></TR>
+<TR><TD> var   </TD><TD> "taub"  </TD><TD> "N/m2"    </TD><TD> "layer stress"     </TD></TR>
+</TABLE>
+
+<TABLE>
+<TR><TD COLSPAN=4>
+**************************************************************************<BR>
+* 2D variables from lake.csv #  x,y,t                                    *<BR>
+**************************************************************************
+</TD></TR>
+<TR><TH> CLASS </TH><TH> NAME                  </TH><TH> UNITS     </TH><TH> DESCRIPTION            </TH></TR>
+<TR><TD> var   </TD><TD> "surface_area"        </TD><TD> "m2"      </TD><TD> "Surface Area"         </TD></TR>
+<TR><TD> var   </TD><TD> "vol_snow"            </TD><TD> "m3"      </TD><TD> "Vol Snow"             </TD></TR>
+<TR><TD> var   </TD><TD> "vol_blue_ice"        </TD><TD> "m3"      </TD><TD> "Vol Blue Ice"         </TD></TR>
+<TR><TD> var   </TD><TD> "vol_white_ice"       </TD><TD> "m3"      </TD><TD> "Vol White Ice"        </TD></TR>
+<TR><TD> var   </TD><TD> "tot_inflow_vol"      </TD><TD> "m3"      </TD><TD> "Total Inflow Volume"  </TD></TR>
+<TR><TD> var   </TD><TD> "tot_outflow_vol"     </TD><TD> "m3"      </TD><TD> "Total Outflow Volume" </TD></TR>
+<TR><TD> var   </TD><TD> "overflow_vol"        </TD><TD> "m3"      </TD><TD> "Overflow Volume"      </TD></TR>
+<TR><TD> var   </TD><TD> "evaporation"         </TD><TD> "m3"      </TD><TD> "Evaporation"          </TD></TR>
+<TR><TD> var   </TD><TD> "rain"                </TD><TD> "m3"      </TD><TD> "Rain"                 </TD></TR>
+<TR><TD> var   </TD><TD> "local_runoff"        </TD><TD> "m3"      </TD><TD> "Local Runoff"         </TD></TR>
+<TR><TD> var   </TD><TD> "snowfall"            </TD><TD> "m3"      </TD><TD> "Snowfall"             </TD></TR>
+<TR><TD> var   </TD><TD> "lake_level"          </TD><TD> "meters"  </TD><TD> "Lake Level"           </TD></TR>
+<TR><TD> var   </TD><TD> "snow_density"        </TD><TD> "unknown" </TD><TD> "Snow Density"         </TD></TR>
+<TR><TD> var   </TD><TD> "albedo"              </TD><TD> "unknown" </TD><TD> "Albedo"               </TD></TR>
+<TR><TD> var   </TD><TD> "max_temp"            </TD><TD> "celsius" </TD><TD> "Maximum Temperature"  </TD></TR>
+<TR><TD> var   </TD><TD> "min_temp"            </TD><TD> "celsius" </TD><TD> "Minimum Temperature"  </TD></TR>
+<TR><TD> var   </TD><TD> "surface_temp"        </TD><TD> "celsius" </TD><TD> "Surface Temperature"  </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qsw"           </TD><TD> "unknown" </TD><TD> "Daily Qsw"            </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qe"            </TD><TD> "unknown" </TD><TD> "Daily Qe"             </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qh"            </TD><TD> "unknown" </TD><TD> "Daily Qh"             </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qlw"           </TD><TD> "unknown" </TD><TD> "Daily Qlw"            </TD></TR>
+<TR><TD> var   </TD><TD> "light"               </TD><TD> "unknown" </TD><TD> "Light"                </TD></TR>
+<TR><TD> var   </TD><TD> "benthic_light"       </TD><TD> "unknown" </TD><TD> "Benthic Light"        </TD></TR>
+<TR><TD> var   </TD><TD> "surface_wave_height" </TD><TD> "meters"  </TD><TD> "Surface Wave Height"  </TD></TR>
+<TR><TD> var   </TD><TD> "surface_wave_length" </TD><TD> "meters"  </TD><TD> "Surface Wave Length"  </TD></TR>
+<TR><TD> var   </TD><TD> "surface_wave_period" </TD><TD> "meters"  </TD><TD> "Surface Wave Period"  </TD></TR>
+<TR><TD> var   </TD><TD> "lake_number"         </TD><TD> "unknown" </TD><TD> "Lake Number"          </TD></TR>
+<TR><TD> var   </TD><TD> "max_dT_dz"           </TD><TD> "m/s"     </TD><TD> "Max dT_dz"            </TD></TR>
+<TR><TD> var   </TD><TD> "CD"                  </TD><TD> "unknown" </TD><TD> "CD"                   </TD></TR>
+<TR><TD> var   </TD><TD> "CHE"                 </TD><TD> "unknown" </TD><TD> "CHE"                  </TD></TR>
+<TR><TD> var   </TD><TD> "z_L"                 </TD><TD> "unknown" </TD><TD> "z_L"                  </TD></TR>
+</TABLE>
+
+**Variables from AED libraries**:
+
+Modules from the AED library also put their variables into the output.nc file.  These are identified by their 3 letter prefix code (eg: Oxy_oxy or OXY_sat are from the Oxygen module.)
+
+When zones are active these variables will additionally have values for each zone rather than each layer. These are identified by the addition of the _Z at the end (eg: OXY_oxy_atm_Z).
+
+### lake .csv
+
+The variables in the lake.csv file are also included in the output.nc file - they are listed above.
+
+### depth_specific .csv
+
+If one or more files are requested through the "csv_point" options these files will contain time, temperature and salinity values at the layer.
+
+### outlet .csv
+
+The outlet files contain the time, flow (volume), temperature and salinity and values for variables from the AED library.
+
 Variable list
 
 ```
