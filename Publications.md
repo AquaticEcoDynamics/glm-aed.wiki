@@ -2,7 +2,7 @@ For technical details of the model, refer to the main 2019 [GMD paper](https://w
 
 Selected papers, reports and theses applying the model are referred to in the below list, but note this list is infrequently updated.
 
-A list of published studies are also available via [Google Scholar](https://scholar.google.com/citations?hl=en&view_op=list_works&authuser=2&gmla=AJsN-F5czadIutFgWTaRqaVisW0jDQfSDSkBrL3IbLr_uXxDQpgPgHtZpEyJVvigEbMIDRLVPPjlkckSMWw8Y82S23RylZn6IQ&user=nDqUBjQAAAAJ), which should include more recent papers.
+A list of published studies are also available via GLM's [Google Scholar](https://scholar.google.com/citations?hl=en&view_op=list_works&authuser=2&gmla=AJsN-F5czadIutFgWTaRqaVisW0jDQfSDSkBrL3IbLr_uXxDQpgPgHtZpEyJVvigEbMIDRLVPPjlkckSMWw8Y82S23RylZn6IQ&user=nDqUBjQAAAAJ) profile, which should include more recent papers.
 
 
 ***
