@@ -1,6 +1,7 @@
 Background
 
 1. Introduction
+2. [Publications](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Publications)
 
 Getting started
 
