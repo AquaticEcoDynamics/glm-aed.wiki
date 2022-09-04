@@ -30,3 +30,5 @@ Developer guide
 3. [Updating existing submodule state](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Updating-existing-submodules)
 4. [Adding new submodules](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-submodules)
 5. Using GLM as a linked library
+
+[FAQs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/FAQs)
