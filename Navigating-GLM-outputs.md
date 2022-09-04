@@ -65,8 +65,8 @@ MATLAB: Create high-quality model outputs using the GLMm scripts
 **************************************************************************
 </TD></TR>
 <TR><TH> CLASS </TH><TH> NAME  </TH><TH> UNITS           </TH><TH> DESCRIPTION </TH></TR>
-<TR><TD> var   </TD><TD> "lon" </TD><TD> "degrees_east"  </TD><TD> Position of the lake </TD></TR>
-<TR><TD> var   </TD><TD> "lat" </TD><TD> "degrees_north" </TD><TD> Position of the lake </TD></TR>
+<TR><TD> var   </TD><TD> "lon" </TD><TD> "degrees_east"  </TD><TD> Longtitude position of the lake </TD></TR>
+<TR><TD> var   </TD><TD> "lat" </TD><TD> "degrees_north" </TD><TD> Latitude position of the lake </TD></TR>
 </TABLE>
 
 <TABLE>
@@ -76,10 +76,7 @@ MATLAB: Create high-quality model outputs using the GLMm scripts
 **************************************************************************
 </TD></TR>
 <TR><TH> CLASS </TH><TH> NAME                </TH><TH> UNITS     </TH><TH> DESCRIPTION </TH></TR>
-<TR><TD> var   </TD><TD> "restart_variables" </TD><TD> "various" </TD><TD>
-    "dep_mx,prev_thick,g_prime_two_layer, energy_avail_max,mass_epi,old_slope,time_end_shear,time_start_shear,
-time_count_end,time_count_sim,half_seiche_period,thermocline_height, f0, fsum,u_f,u0,u_avg"
-</TD></TR>
+<TR><TD> var   </TD><TD> "restart_variables" </TD><TD> "various" </TD><TD> Variables saved to enable a restart </TD></TR>
 </TABLE>
 
 <TABLE>
@@ -90,7 +87,7 @@ time_count_end,time_count_sim,half_seiche_period,thermocline_height, f0, fsum,u_
 </TD></TR>
 <TR><TH> CLASS </TH><TH> NAME                  </TH><TH> UNITS     </TH><TH> DESCRIPTION          </TH></TR>
 <TR><TD> var   </TD><TD> "NS"                  </TD><TD> "none"    </TD><TD> "Number of Layers"   </TD></TR>
-<TR><TD> var   </TD><TD> "time"                </TD><TD> time_str  </TD><TD>                      </TD></TR>
+<TR><TD> var   </TD><TD> "time"                </TD><TD> time_str  </TD><TD> "format of the time string" </TD></TR>
 <TR><TD> var   </TD><TD> "blue_ice_thickness"  </TD><TD> "meters"  </TD><TD> "Height of Ice"      </TD></TR>
 <TR><TD> var   </TD><TD> "snow_thickness"      </TD><TD> "meters"  </TD><TD> "Height of Snow"     </TD></TR>
 <TR><TD> var   </TD><TD> "white_ice_thickness" </TD><TD> "meters"  </TD><TD> "Height of WhiteIce" </TD></TR>
@@ -127,7 +124,7 @@ time_count_end,time_count_sim,half_seiche_period,thermocline_height, f0, fsum,u_
 <TR><TD> </TD></TR>
 <TR><TD> var   </TD><TD> "dens"  </TD><TD> "unknown" </TD><TD> "density"          </TD></TR>
 <TR><TD> var   </TD><TD> "radn"  </TD><TD> "unknown" </TD><TD> "solar radiation"  </TD></TR>
-<TR><TD> var   </TD><TD> "extc"  </TD><TD> "unknown" </TD><TD> "extc_coef"        </TD></TR>
+<TR><TD> var   </TD><TD> "extc"  </TD><TD> "unknown" </TD><TD> "extinction coefficient" </TD></TR>
 <TR><TD> </TD></TR>
 <TR><TD> var   </TD><TD> "umean" </TD><TD> "m/s"     </TD><TD> "mean velocity"    </TD></TR>
 <TR><TD> var   </TD><TD> "uorb"  </TD><TD> "m/s"     </TD><TD> "orbital velocity" </TD></TR>
@@ -154,24 +151,24 @@ time_count_end,time_count_sim,half_seiche_period,thermocline_height, f0, fsum,u_
 <TR><TD> var   </TD><TD> "snowfall"            </TD><TD> "m3"      </TD><TD> "Snowfall"             </TD></TR>
 <TR><TD> var   </TD><TD> "lake_level"          </TD><TD> "meters"  </TD><TD> "Lake Level"           </TD></TR>
 <TR><TD> var   </TD><TD> "snow_density"        </TD><TD> "unknown" </TD><TD> "Snow Density"         </TD></TR>
-<TR><TD> var   </TD><TD> "albedo"              </TD><TD> "unknown" </TD><TD> "Albedo"               </TD></TR>
+<TR><TD> var   </TD><TD> "albedo"              </TD><TD> "unknown" </TD><TD> "Surface Albedo"       </TD></TR>
 <TR><TD> var   </TD><TD> "max_temp"            </TD><TD> "celsius" </TD><TD> "Maximum Temperature"  </TD></TR>
 <TR><TD> var   </TD><TD> "min_temp"            </TD><TD> "celsius" </TD><TD> "Minimum Temperature"  </TD></TR>
 <TR><TD> var   </TD><TD> "surface_temp"        </TD><TD> "celsius" </TD><TD> "Surface Temperature"  </TD></TR>
-<TR><TD> var   </TD><TD> "daily_qsw"           </TD><TD> "unknown" </TD><TD> "Daily Qsw"            </TD></TR>
-<TR><TD> var   </TD><TD> "daily_qe"            </TD><TD> "unknown" </TD><TD> "Daily Qe"             </TD></TR>
-<TR><TD> var   </TD><TD> "daily_qh"            </TD><TD> "unknown" </TD><TD> "Daily Qh"             </TD></TR>
-<TR><TD> var   </TD><TD> "daily_qlw"           </TD><TD> "unknown" </TD><TD> "Daily Qlw"            </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qsw"           </TD><TD> "Joules"  </TD><TD> "Shortwave Radiation"  </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qe"            </TD><TD> "Joules"  </TD><TD> "Latent Heat"          </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qh"            </TD><TD> "Joules"  </TD><TD> "Sensible Heat"        </TD></TR>
+<TR><TD> var   </TD><TD> "daily_qlw"           </TD><TD> "Joules"  </TD><TD> "Longwave Radiation"   </TD></TR>
 <TR><TD> var   </TD><TD> "light"               </TD><TD> "unknown" </TD><TD> "Light"                </TD></TR>
 <TR><TD> var   </TD><TD> "benthic_light"       </TD><TD> "unknown" </TD><TD> "Benthic Light"        </TD></TR>
 <TR><TD> var   </TD><TD> "surface_wave_height" </TD><TD> "meters"  </TD><TD> "Surface Wave Height"  </TD></TR>
 <TR><TD> var   </TD><TD> "surface_wave_length" </TD><TD> "meters"  </TD><TD> "Surface Wave Length"  </TD></TR>
 <TR><TD> var   </TD><TD> "surface_wave_period" </TD><TD> "meters"  </TD><TD> "Surface Wave Period"  </TD></TR>
 <TR><TD> var   </TD><TD> "lake_number"         </TD><TD> "unknown" </TD><TD> "Lake Number"          </TD></TR>
-<TR><TD> var   </TD><TD> "max_dT_dz"           </TD><TD> "m/s"     </TD><TD> "Max dT_dz"            </TD></TR>
-<TR><TD> var   </TD><TD> "CD"                  </TD><TD> "unknown" </TD><TD> "CD"                   </TD></TR>
-<TR><TD> var   </TD><TD> "CHE"                 </TD><TD> "unknown" </TD><TD> "CHE"                  </TD></TR>
-<TR><TD> var   </TD><TD> "z_L"                 </TD><TD> "unknown" </TD><TD> "z_L"                  </TD></TR>
+<TR><TD> var   </TD><TD> "max_dT_dz"           </TD><TD> "m/s"     </TD><TD> "Max difference in temp between layers" </TD></TR>
+<TR><TD> var   </TD><TD> "CD"                  </TD><TD> "m/s"     </TD><TD> "Coefficient of Wind Drag"   </TD></TR>
+<TR><TD> var   </TD><TD> "CHE"                 </TD><TD> "unknown" </TD><TD> "Coefficient of Wind chwn??? </TD></TR>
+<TR><TD> var   </TD><TD> "z_L"                 </TD><TD> "unknown" </TD><TD> "atmospheric stability"      </TD></TR>
 </TABLE>
 
 **Variables from AED libraries**:
