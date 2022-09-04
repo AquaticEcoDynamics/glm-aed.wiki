@@ -32,3 +32,4 @@ Developer guide
 5. Using GLM as a linked library
 
 [FAQs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/FAQs)
+[License](https://github.com/AquaticEcoDynamics/glm-aed/blob/main/LICENSE)
