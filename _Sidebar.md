@@ -10,8 +10,8 @@ Getting started
 3. [`glm.nml` configuration file](https://github.com/AquaticEcoDynamics/glm-aed/wiki/The-GLM-configuration-file)
 4. Running example cases
 5. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
-   - [output **.nc**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
-   - lake **.csv**
+   - [output **.nc**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/output_nc)
+   - [lake **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/lake_csv)
    - depth_specific **.csv**
    - outlet **.csv**
 
