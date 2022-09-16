@@ -160,23 +160,13 @@ Variables within the NC file include:
 
 **Variables from AED libraries**:
 
-Modules from the AED library also put their variables into the output.nc file.  These are identified by their 3 letter prefix code (eg: Oxy_oxy or OXY_sat are from the Oxygen module.)
+Modules from the AED library also put their variables into the output.nc file.  These are identified by their 3 letter prefix code (eg: OXY_oxy or OXY_sat are from the AED Oxygen module.)
 
-When zones are active these variables will additionally have values for each zone rather than each layer. These are identified by the addition of the _Z at the end (eg: OXY_oxy_atm_Z).
+When sediment zones are active (`benthic_mode = 2`), benthic/sediment (2D) variables will additionally have values for each zone rather than each layer. These are identified by the addition of the _Z at the end (eg: OXY_oxy_atm_Z).
 
-### lake .csv
+<br>
 
-The variables in the lake.csv file are also included in the output.nc file - they are listed above.
-
-### depth_specific .csv
-
-If one or more files are requested through the "csv_point" options these files will contain time, temperature and salinity values at the layer.
-
-### outlet .csv
-
-The outlet files contain the time, flow (volume), temperature and salinity and values for variables from the AED library.
-
-Variable list
+## Example `ncdump` variable list
 
 ```
 netcdf output {
