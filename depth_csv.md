@@ -33,10 +33,10 @@ Users seeking to record the output conditions can configure the output level/lay
 <TR><TD COLSPAN=4>
 </TD></TR>
 <TR><TH> CLASS </TH><TH> NAME                  </TH><TH> UNITS     </TH><TH> DESCRIPTION            </TH></TR>
-<TR><TD> var   </TD><TD>  temp                 </TD><TD>  C        </TD><TD>  Outlet/overflow water temperature     </TD></TR>
-<TR><TD> var   </TD><TD>  salt                 </TD><TD>  ppt      </TD><TD>  Outlet/overflow water salinity          </TD></TR>
-<TR><TD> var   </TD><TD>  *AED_var1*            </TD><TD>  ...      </TD><TD>  Outlet/overflow water quality variable concentration         </TD></TR>
-<TR><TD> var   </TD><TD>  *AED_var2*            </TD><TD>  ...      </TD><TD>  Outlet/overflow water quality variable concentration         </TD></TR>
+<TR><TD> var   </TD><TD>  temp                 </TD><TD>  C        </TD><TD>  Water temperature at specified depth/height     </TD></TR>
+<TR><TD> var   </TD><TD>  salt                 </TD><TD>  ppt      </TD><TD>  Water salinity at specified depth/height           </TD></TR>
+<TR><TD> var   </TD><TD>  *AED_var1*            </TD><TD>  ...      </TD><TD>  Water quality variable concentration at specified depth/height        </TD></TR>
+<TR><TD> var   </TD><TD>  *AED_var2*            </TD><TD>  ...      </TD><TD>  Water quality variable concentration at specified depth/height        </TD></TR>
 
 </TABLE>
 
