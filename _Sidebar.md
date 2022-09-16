@@ -13,7 +13,7 @@ Getting started
    - [output **.nc**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/output_nc)
    - [lake **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/lake_csv)
    - depth_specific **.csv**
-   - outlet **.csv**
+   - [outlet **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/outlet_csv)
 
 Advanced use
 
