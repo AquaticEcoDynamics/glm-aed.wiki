@@ -8,11 +8,11 @@ Getting started
 1. [Downloading](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Downloading-the-model)
 2. [Running the model](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Running-the-model)
 3. [`glm.nml` configuration file](https://github.com/AquaticEcoDynamics/glm-aed/wiki/The-GLM-configuration-file)
-4. Running example cases
+4. [Tutorials & examples](https://github.com/AquaticEcoDynamics/glm-aed/wiki/examples)
 5. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
    - [output **.nc**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/output_nc)
    - [lake **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/lake_csv)
-   - depth_specific **.csv**
+   - [depth_specific] **.csv**(https://github.com/AquaticEcoDynamics/glm-aed/wiki/depth_csv)
    - [outlet **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/outlet_csv)
 
 Advanced use
