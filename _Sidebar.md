@@ -12,16 +12,16 @@ Getting started
 5. [Navigating GLM outputs](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Navigating-GLM-outputs)
    - [output **.nc**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/output_nc)
    - [lake **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/lake_csv)
-   - [depth_specific] **.csv**(https://github.com/AquaticEcoDynamics/glm-aed/wiki/depth_csv)
+   - [depth_specific **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/depth_csv)
    - [outlet **.csv**](https://github.com/AquaticEcoDynamics/glm-aed/wiki/outlet_csv)
 
 Advanced use
 
-1. Using GLM in R
-2. [Command line options](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Command-Line-Options)
-3. Restarting a simulation
-4. Customising the WQ setup
-5. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
+1. [Command line options](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Command-Line-Options)
+2. Restarting a simulation
+3. Customising the WQ setup
+4. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
+5. Using GLM in R
 
 Developer guide
 
