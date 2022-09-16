@@ -1,8 +1,12 @@
+<br>
+
 ## *depth_specific*.csv
 
 <br>
 
 Optional csv time-series files for recording the conditions at a given lake depth can be configured. Variables that can be configured to be output in these files are outlined below.
+
+<br>
 
 ### Depth from bottom or depth from surface
 
@@ -35,3 +39,5 @@ Users seeking to record the output conditions can configure the output level/lay
 <TR><TD> var   </TD><TD>  *AED_var2*            </TD><TD>  ...      </TD><TD>  Outlet/overflow water quality variable concentration         </TD></TR>
 
 </TABLE>
+
+<br>
