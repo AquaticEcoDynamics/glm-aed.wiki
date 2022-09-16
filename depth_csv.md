@@ -17,6 +17,8 @@ Users seeking to record the output conditions can configure the output level/lay
 
 ### Configuration 
 
+Add the follow entries to the `&output` block in `glm3.nml`
+
 		 !-- Depth specific outputs
 		    csv_point_nlevs = 2
 		    csv_point_fname = 'WQ_' 
