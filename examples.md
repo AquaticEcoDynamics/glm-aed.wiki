@@ -1,6 +1,10 @@
+<br>
+
 ## Example lake simulations
 
 Goto the `glm-examples` folder of this repository for currently compatible example simulations.
+
+<br>
 
 ## Tutorials
 
