@@ -1,6 +1,6 @@
 <br>
 
-## *depth_specific*.csv
+## *depth_specific*.csv (e.g. WQ_5.csv)
 
 <br>
 
