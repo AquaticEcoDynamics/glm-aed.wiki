@@ -1,5 +1,7 @@
 ## outlet.csv
 
+<br>
+
 The optional file `outlet.csv` records the selected variables within the outlets / withdrawals that are configured to be taken from the lake. Variables that can be configured to be output in the outlet files are outlined below.
 
 ### Single or combined outlet conditions
@@ -8,6 +10,24 @@ Users seeking to record the output water quality conditions must set `csv_outlet
 
 The model can optionally combine all the output and overflowing water into a combined file, using the `csv_outlet_allinone` option. This may be used for looking at discharges to downstream rivers, for example.
 
+
+<br>
+
+### Configuration 
+
+			  
+			  !-- Combined outlet file & overflow
+				csv_outlet_allinone = .false.
+				csv_outlet_fname = 'outlet_'
+				csv_outlet_nvars = 4
+				csv_outlet_vars = 'flow',           ! <--- ADD SELECTED VARIABLES TO THIS LIST TO ADD TO THIS FILE
+				                  'temp',
+				                  'salt',
+				                  'OXY_oxy',
+				csv_ovrflw_fname = "overflow"
+
+
+<br>
 
 ### Column options:
 
@@ -26,16 +46,3 @@ The model can optionally combine all the output and overflowing water into a com
 
 </TABLE>
 
-
-### Configuration 
-
-			  
-			  !-- Combined outlet file & overflow
-				csv_outlet_allinone = .false.
-				csv_outlet_fname = 'outlet_'
-				csv_outlet_nvars = 4
-				csv_outlet_vars = 'flow',           ! <--- ADD SELECTED VARIABLES TO THIS LIST TO ADD TO THIS FILE
-				                  'temp',
-				                  'salt',
-				                  'OXY_oxy',
-				csv_ovrflw_fname = "overflow"
