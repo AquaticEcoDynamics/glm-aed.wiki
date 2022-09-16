@@ -17,7 +17,7 @@ Users seeking to record the output conditions can configure the output level/lay
 
 ### Configuration 
 
-Add the follow entries to the `&output` block in `glm3.nml`. Note that, the frequency of the output to the csv file will depend upon the parameter `nsave`.
+Add the follow entries to the [`&output` block](https://aquatic.science.uwa.edu.au/research/models/GLM/configuration.html#tab6) in `glm3.nml`. Note that, the frequency of the output to the csv file will depend upon the parameter `nsave`.
 
 		 !-- Depth specific outputs
 		    csv_point_nlevs = 2
