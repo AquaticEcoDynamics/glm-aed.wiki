@@ -16,16 +16,15 @@ The model can optionally combine all the output and overflowing water into a com
 ### Configuration 
 
 			  
-			  !-- Combined outlet file & overflow
-				csv_outlet_allinone = .false.
-				csv_outlet_fname = 'outlet_'
-				csv_outlet_nvars = 4
-				csv_outlet_vars = 'flow',           ! <--- ADD SELECTED VARIABLES TO THIS LIST TO ADD TO THIS FILE
-				                  'temp',
-				                  'salt',
-				                  'OXY_oxy',
-				csv_ovrflw_fname = "overflow"
-
+ !-- Combined outlet file & overflow
+    csv_outlet_allinone = .false.
+    csv_outlet_fname = 'outlet_'
+    csv_outlet_nvars = 4
+    csv_outlet_vars = 'flow',           ! <--- ADD VARIABLES TO THIS LIST TO ADD THEM TO FILE
+                      'temp',
+		      'salt',
+                      'OXY_oxy',
+    csv_ovrflw_fname = "overflow"
 
 <br>
 
