@@ -98,7 +98,7 @@ URBAN STORMWATER RUNOFF IMPACTS ON THE ECOSYSTEM OF A TROPICAL LAKE.
 TALITA SILVA, BRIGITTE VINÇON-LEITE, BRUNO LEMAIRE ,KASANDRA POAGUE & NILO NASCIMENTO, 2017. E-proceedings of the 36th IAHR World Congress [Download](https://www.researchgate.net/profile/Talita_Silva5/publication/281492739_URBAN_STORMWATER_RUNOFF_IMPACTS_ON_THE_ECOSYSTEM_OF_A_TROPICAL_LAKE/links/55eaf84108ae3e1218469302.pdf)
 
 Simulating 2368 temperate lakes reveals weak coherence in stratification phenology.
-Read, J., Hansen, G, Van Den Hoek, J, Hanson, P.,Bruce, L.C., Markfort, C.D., 2014. Ecological Modelling, 291: 142-150. DOI: 10.1016/j.ecolmodel.2014.07.029 [Download](https://aquatic.science.uwa.edu.au/research/models/GLM/downloads/Read_et_al_2014_GLM)
+Read, J., Hansen, G, Van Den Hoek, J, Hanson, P.,Bruce, L.C., Markfort, C.D., 2014. Ecological Modelling, 291: 142-150. DOI: 10.1016/j.ecolmodel.2014.07.029 [Download](https://doi.org/10.1016/j.ecolmodel.2014.07.029)
 
 Comparing ice and temperature simulations by four dynamic lake models in Harp Lake: past performance and future predictions. 
 Yao, H., N.R. Samal, K.D. Joehnk, X.Fang, L.C. Bruce, D.C. Pierson, J.A. Rusak, A. James. 2014. Hydrological Processes, 28: 4587–4601. [Download](https://onlinelibrary.wiley.com/doi/10.1002/hyp.10180/abstract)
