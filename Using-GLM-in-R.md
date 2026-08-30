@@ -17,6 +17,9 @@ and case studies for users new to lake modelling.
 This repository also provides a [Binder](https://mybinder.org/v2/gh/AquaticEcoDynamics/glm-aed/HEAD?urlpath=rstudio)
 environment with RStudio, launchable from the badge on the repository README.
 
+For a Python interface, see
+[Using GLM in Python](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Using-GLM-in-Python).
+
 ## Still to document
 
 - Whether `GLM3r` and `glmtools` work against GLM 4.0.0 output, and any changes needed.

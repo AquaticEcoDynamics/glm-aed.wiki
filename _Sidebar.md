@@ -22,6 +22,7 @@ Advanced use
 3. [Customising the WQ setup](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Customising-the-WQ-setup)
 4. [Adding a new example lake](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-example-lake)
 5. [Using GLM in R](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Using-GLM-in-R)
+6. [Using GLM in Python](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Using-GLM-in-Python)
 
 Developer guide
 
