@@ -18,4 +18,4 @@ For details of the model, refer to the open-access [GLM GMD paper](https://www.g
 
 Happy modelling!
 
-![GLM model overview](https://aquatic.science.uwa.edu.au/research/models/GLM/images/glm_slide1_.jpg)
+![GLM model overview](https://aquaticecodynamics.github.io/glm-aed/assets/glm-overview.jpg)
