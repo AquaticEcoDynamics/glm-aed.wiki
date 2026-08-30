@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/wiki/AquaticEcoDynamics/glm-aed/images/py-plus-glm.png" alt="Python + GLM = GLM-py" width="600">
+
 **GLM-py** provides a Python interface to GLM. It can be used for both model setup and
 simulation management, and for post-processing of model output.
 
