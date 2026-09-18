@@ -28,7 +28,7 @@ Developer guide
 
 1. [Downloading the code](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Downloading-the-code)
 2. [Compiling the code](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Compiling-the-code)
-3. [Contributing to the GLM-AED project)(https://github.com/AquaticEcoDynamics/glm-aed/wiki/Contributing-to-glmaed)
+3. [Contributing to the GLM-AED project)(https://github.com/AquaticEcoDynamics/glm-aed/wiki/Contributing-to-the-GLM-AED-project)
 3. [Updating existing submodule state](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Updating-existing-submodules)
 4. [Adding new submodules](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Adding-new-submodules)
 5. [Using GLM as a linked library](https://github.com/AquaticEcoDynamics/glm-aed/wiki/Using-GLM-as-a-linked-library)
